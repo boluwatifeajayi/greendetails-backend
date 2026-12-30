@@ -52,7 +52,7 @@ router.post(
 
       jwt.sign(
         payload,
-        "mysecret",
+        process.env.JWT_SECRET,
         {
           expiresIn: 360000
         },
