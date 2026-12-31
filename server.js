@@ -7,6 +7,11 @@ const app = express();
 
 const settings = 'production';
 
+if (!process.env.MONGO_URI || !process.env.JWT_SECRET) {
+  console.error('MONGO_URI and JWT_SECRET must be set (see .env.example)');
+  process.exit(1);
+}
+
 // Connect Database
 connectDB();
 

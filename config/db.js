@@ -1,6 +1,6 @@
 const mongoose = require('mongoose');
 
-const db = "mongodb+srv://bolu:bolu123@omesh.u8dgb.mongodb.net/?retryWrites=true&w=majority";
+const db = process.env.MONGO_URI;
 
 const connectDB = async () => {
   try {
